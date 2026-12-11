@@ -31,7 +31,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 const GITHUB_URL =
-  process.env.GITHUB_URL || "https://github.com/r2k-venom/vtu-course-automation";
+  process.env.GITHUB_URL || "https://github.com/R2K-VENOM/vtu-autopilot-vercel";
 
 
 // ── Runtime-configurable settings ────────────────────────────────────────────
